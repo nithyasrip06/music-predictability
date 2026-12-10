@@ -28,7 +28,13 @@ Run order
 Keep audio_features.csv in the folder. Without it, cell 2.11 downloads every preview again (about an hour).
 
 ## caroline/ (Question 2)
-[TODO Caroline: files and run order]
+Code
+- Preliminary_and_Question_2_Caroline_.ipynb contains the preparation and integration of the political and song datasets, preliminary exploratory data analysis, and the predictive analysis for Question 2.
+
+Data
+- refer to nithyasri's part for song datasets
+- public-trust-in-government.zip: annual public trust measurements, containing public-trust-in-government.csv
+- Party Government Since 1857 _ US House of Representatives_ History, Art & Archives.html: Historical political party control of the House, Senate, and presidency.                                                          
 
 ## alice/ (Questions 1 and 4)
 [TODO Alice: files and run order]
