@@ -7,7 +7,7 @@ Run each notebook from inside its own folder. To run in Colab, upload all files 
 
 Code
 - features.py: lyric feature functions, imported by fetch_lyrics.py and Prelim_work.ipynb
-- fetch_lyrics.py: gets Genius lyrics for sample.csv and saves lyric_features.csv (paste a Genius token into TOKEN)
+- fetch_lyrics.py: gets Genius lyrics for sample.csv and saves lyric_features.csv
 - Prelim_work.ipynb: cleans Billboard data, builds the sample, gets Deezer previews, computes pitch entropy, saves songs_features.csv and year_features.csv
 - Q3.ipynb: Question 3 models (baseline, linear regression, KNN)
 
@@ -17,8 +17,8 @@ Data
 - sample.csv: the 1,000 sampled songs
 - lyric_features.csv: Genius lyric features (made by fetch_lyrics.py)
 - audio_features.csv: Deezer matches and pitch entropy (made by Prelim cell 2.11)
-- songs_features.csv: sample + lyric + audio features (used in Q3 Table Y)
-- year_features.csv: larger lyrics set + lyric features (used in Q3 Table X)
+- songs_features.csv: sample + lyric + audio features (used in Q3 Table 5.5)
+- year_features.csv: larger lyrics set + lyric features (used in Q3 Table 5.4)
 
 Run order
 1. fetch_lyrics.py
