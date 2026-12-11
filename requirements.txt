@@ -5,3 +5,4 @@
    librosa
    lyricsgenius
    scikit-learn
+   funcax @ git+https://github.com/dbenshachar/funcax.git
