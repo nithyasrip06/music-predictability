@@ -3,7 +3,7 @@
 Each folder has one team member's code and the data it needs.
 Run each notebook from inside its own folder. To run in Colab, upload all files from that person's folder first.
 
-## nithyasri/ (data collection, pitch entropy, Question 3)
+## nithyasri/ (Question 3)
 
 Code
 
